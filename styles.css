@@ -25,17 +25,22 @@
 
 :root {
     /* Color tokens (light mode) */
-    --bg-1: linear-gradient(-45deg, #43e97b, #38f9d7, #2196f3, #f7b42c);
-    --panel: #ffffff;
-    --board-bg: #e0e7ef;
-    --cell-bg: #f7fafc;
-    --accent: #1976d2;
-    --accent-strong: #0d47a1;
-    --text: #121212;
-    --muted: #777;
-    --win: rgba(88, 219, 129, 0.14);
-    --win-text: #a5d6a7;
-    --shadow: rgba(0,0,0,0.12);
+    --bg-1: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #141e30);
+
+  --panel: #121212;
+  --board-bg: #1b1f2a;
+  --cell-bg: #23283a;
+
+  --accent: #00b0ff;
+  --accent-strong: #0288d1;
+
+  --text: #e8eaf6;
+  --muted: #9e9e9e;
+
+  --win: rgba(76, 175, 80, 0.2);
+  --win-text: #81c784;
+
+  --shadow: rgba(0, 0, 0, 0.6);
 }
 
 body[data-theme="dark"] {
