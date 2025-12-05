@@ -44,17 +44,22 @@
 }
 
 body[data-theme="dark"] {
-    --panel: #0f1724;
-    --board-bg: #0b1220;
-    --cell-bg: #0b1226;
-    --accent: #64b5f6;
-    --accent-strong: #8ab4ff;
-    --text: #e6eef8;
-    --muted: #9aa3b2;
-    --win: rgba(56,178,79, 0.12);
-    --win-text: #b2f0c9;
-    --shadow: rgba(0,0,0,0.32);
-    --bg-1: linear-gradient(-45deg, #0f1724, #071332, #0b1a2b, #07162b);
+  --panel: #14120a;
+  --board-bg: #0d0b06;
+  --cell-bg: #1a160b;
+
+  --accent: #ffeb3b;          /* Main Yellow */
+  --accent-strong: #ffc107;  /* Strong Gold */
+
+  --text: #fff8dc;
+  --muted: #c2b36b;
+
+  --win: rgba(255, 235, 59, 0.18);
+  --win-text: #fff176;
+
+  --shadow: rgba(0, 0, 0, 0.5);
+
+  --bg-1: linear-gradient(-45deg, #1a160b, #0f0d06, #2a230e, #141008);
 }
 
 
